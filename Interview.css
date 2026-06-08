@@ -1,0 +1,133 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* VARIABLES */
+:root{
+
+    --menu-bg: rgba(60,40,20,0.85);
+    --menu-hover-bg:#f4e8c1;
+    --menu-hover-text:#3d2b1f;
+
+    --paper-bg:rgba(255,248,220,0.92);
+
+    --text-color:#2c1d12;
+
+    --font-main:Georgia, serif;
+}
+
+/* BODY */
+body{
+
+    font-family:var(--font-main);
+
+    background-image:
+    linear-gradient(
+    rgba(245,235,210,0.6),
+    rgba(245,235,210,0.6)
+    ),
+    url("../images/versailles-palace.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+
+    color:var(--text-color);
+}
+
+/* MENU */
+#menu{
+
+    position:fixed;
+    top:20px;
+    left:20px;
+
+    display:flex;
+    gap:15px;
+
+    z-index:1000;
+}
+
+#menu a{
+    text-decoration:none;
+}
+
+.menuItem{
+
+    padding:12px 18px;
+
+    background:var(--menu-bg);
+    color:white;
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.menuItem:hover{
+
+    background:var(--menu-hover-bg);
+    color:var(--menu-hover-text);
+
+    transform:translateY(-2px);
+}
+
+/* CONTENT */
+
+#content{
+
+    width:80%;
+    margin:auto;
+
+    padding-top:120px;
+    padding-bottom:50px;
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.interviewBox{
+
+    background:var(--paper-bg);
+
+    padding:30px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.interviewBox h2{
+
+    margin-bottom:15px;
+}
+
+.interviewBox p{
+
+    line-height:1.8;
+
+    margin-bottom:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    #content{
+        width:95%;
+    }
+
+    #menu{
+        flex-wrap:wrap;
+    }
+
+}

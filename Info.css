@@ -1,0 +1,132 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* THEME VARIABLES */
+:root {
+    --menu-bg: rgba(60, 40, 20, 0.85);
+    --menu-hover-bg: #f4e8c1;
+    --menu-hover-text: #3d2b1f;
+
+    --paper-bg: rgba(255, 248, 220, 0.92);
+    --paper-border: rgba(120, 90, 60, 0.3);
+
+    --text-color: #2c1d12;
+    --font-main: Georgia, "Times New Roman", serif;
+}
+
+/* BODY */
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: #d8c9a3;
+}
+
+/* MENU */
+#menu {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    display: flex;
+    gap: 15px;
+
+    z-index: 1000;
+}
+
+.menuItem {
+    padding: 12px 18px;
+
+    background: var(--menu-bg);
+    color: white;
+
+    border-radius: 10px;
+
+    transition: 0.25s ease;
+    backdrop-filter: blur(4px);
+}
+
+#menu a {
+    text-decoration: none;
+}
+
+.menuItem:hover {
+    background: var(--menu-hover-bg);
+    color: var(--menu-hover-text);
+
+    transform: translateY(-2px);
+}
+
+/* CONTENT SECTION */
+#content {
+    min-height: 100vh;
+
+    background-image:
+        linear-gradient(
+            rgba(245, 235, 210, 0.55),
+            rgba(245, 235, 210, 0.55)
+        ),
+        url("../image/1611219.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    padding: 120px 0 60px;
+}
+
+/* HEADINGS */
+h1, h2, h3, h4 {
+    width: 75%;
+    margin: 20px auto 10px;
+
+    color: #2c1d12;
+
+    text-shadow: 1px 1px 3px rgba(255,255,255,0.4);
+}
+
+/* TEXT BOXES */
+p, ul, ol {
+    width: 75%;
+
+    margin: 15px auto;
+    padding: 25px 35px;
+
+    background: var(--paper-bg);
+
+    border-radius: 15px;
+
+    border: 1px solid var(--paper-border);
+
+    line-height: 1.8;
+    font-size: 18px;
+
+    box-shadow:
+        0 4px 15px rgba(0,0,0,0.15),
+        inset 0 0 30px rgba(120,90,60,0.05);
+
+    backdrop-filter: blur(3px);
+}
+
+/* LISTS */
+ul, ol {
+    padding-left: 55px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    #menu {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    p, ul, ol, h1, h2, h3 {
+        width: 90%;
+        padding: 20px;
+    }
+}
